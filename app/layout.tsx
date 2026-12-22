@@ -1,5 +1,12 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono, Libre_Bodoni, Pacifico } from "next/font/google";
+import {
+  Bricolage_Grotesque,
+  Geist,
+  Geist_Mono,
+  Manrope,
+  Pacifico,
+  Space_Mono,
+} from "next/font/google";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -12,10 +19,20 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
-const heroSerif = Libre_Bodoni({
-  variable: "--font-hero-serif",
+const bricolage = Bricolage_Grotesque({
+  variable: "--font-bricolage",
   subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
+});
+
+const manrope = Manrope({
+  variable: "--font-manrope",
+  subsets: ["latin"],
+});
+
+const spaceMono = Space_Mono({
+  variable: "--font-space",
+  subsets: ["latin"],
+  weight: ["400", "700"],
 });
 
 const logoScript = Pacifico({
@@ -37,7 +54,7 @@ export default function RootLayout({
   return (
     <html lang="en" className="scroll-smooth">
       <body
-        className={`${geistSans.variable} ${geistMono.variable} ${heroSerif.variable} ${logoScript.variable} flex min-h-dvh flex-col antialiased`}
+        className={`${geistSans.variable} ${geistMono.variable} ${bricolage.variable} ${manrope.variable} ${spaceMono.variable} ${logoScript.variable} flex min-h-dvh flex-col antialiased`}
       >
         {children}
       </body>

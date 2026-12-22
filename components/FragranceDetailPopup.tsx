@@ -53,7 +53,7 @@ type SummaryResponse = {
 
 function Tag({ children }: { children: ReactNode }) {
   return (
-    <span className="border border-black bg-brand-cream px-2.5 py-[5px] font-[family-name:var(--font-geist-mono)] text-[0.58rem] font-medium uppercase tracking-[0.08em] text-black">
+    <span className="font-label border border-black bg-brand-cream px-2.5 py-[5px] text-[0.58rem] font-medium uppercase tracking-[0.08em] text-black">
       {children}
     </span>
   );
@@ -69,7 +69,7 @@ function ChipRow({
   children: ReactNode;
 }) {
   const labelClass =
-    "font-[family-name:var(--font-geist-mono)] text-[0.58rem] uppercase tracking-[0.14em] text-neutral-400";
+    "font-label text-[0.58rem] font-medium uppercase tracking-[0.14em] text-neutral-400";
 
   if (stacked) {
     return (
@@ -406,7 +406,7 @@ export default function FragranceDetailPopup({
 
       {fragrance ? (
         <div className="grid min-h-0 flex-1 grid-cols-1 overflow-y-auto lg:grid-cols-2">
-            <div className="flex flex-col border-b border-black p-6 sm:p-8 lg:border-b-0 lg:border-r">
+            <div className="flex flex-col border-b mb-2 border-black p-6 sm:p-8 lg:border-b-0 lg:border-r">
               <div className="flex items-start justify-between gap-4 pr-8">
                 <div className="min-w-0">
                   <span className="inline-block border border-black bg-white px-2.5 py-1.5 font-[family-name:var(--font-geist-mono)] text-[0.7rem] font-medium uppercase tracking-[0.14em] text-black shadow-[3px_3px_0_#000]">
@@ -605,21 +605,21 @@ export default function FragranceDetailPopup({
 
             <div className="grid min-h-0 flex-1 grid-cols-1 lg:grid-cols-[minmax(0,1.05fr)_minmax(15.5rem,0.9fr)]">
               <div className="flex min-h-0 flex-col overflow-y-auto border-b-2 border-black p-6 sm:px-8 sm:py-7 lg:border-b-0">
-                <p className="text-[0.82rem] text-neutral-400">{fragrance.brand}</p>
-                <h3 className="mt-0.5 font-[family-name:var(--font-hero-serif)] text-[clamp(2.35rem,4vw,3.15rem)] font-medium leading-[0.92] tracking-[-0.04em] text-black">
+                <p className="font-body text-[0.82rem] font-medium text-neutral-400">{fragrance.brand}</p>
+                <h3 className="font-display mt-0.5 text-[clamp(2.35rem,4vw,3.15rem)] font-extrabold leading-[0.92] tracking-[-0.04em] text-black">
                   {fragrance.name}
                 </h3>
 
                 <div className="mt-6 w-fit shrink-0 self-start rotate-[5deg] border-[3px] border-black bg-brand-cream px-5 py-3.5 shadow-[5px_5px_0_#000]">
-                  <p className="flex items-end font-[family-name:var(--font-hero-serif)] leading-none">
-                    <span className="text-[2.85rem] font-medium tracking-[-0.04em] text-brand-red sm:text-[3.15rem]">
+                  <p className="flex items-end leading-none">
+                    <span className="font-display text-[2.85rem] font-medium tracking-[-0.04em] text-brand-red sm:text-[3.15rem]">
                       {average_rating == null ? "—" : average_rating.toFixed(1)}
                     </span>
-                    <span className="mb-1 ml-1 text-[0.9rem] text-neutral-400">
+                    <span className="font-label mb-1 ml-1 text-[0.9rem] text-neutral-400">
                       /10
                     </span>
                   </p>
-                  <p className="mt-2 font-[family-name:var(--font-geist-mono)] text-[0.55rem] uppercase tracking-[0.16em] text-neutral-400">
+                  <p className="font-label mt-2 text-[0.55rem] uppercase tracking-[0.16em] text-neutral-400">
                     {total_votes.toLocaleString()} ratings
                   </p>
                 </div>
@@ -667,7 +667,7 @@ export default function FragranceDetailPopup({
                   ) : null}
                 </div>
 
-                <div className="mt-auto flex flex-col items-start gap-4 border-t border-neutral-300 pt-8">
+                <div className=" flex flex-col items-start gap-4 border-t mt-2 border-neutral-300 pt-8">
                   <button
                     type="button"
                     onClick={() =>
@@ -753,10 +753,10 @@ export default function FragranceDetailPopup({
 
               <div className="flex min-h-0 flex-col border-black p-6 sm:px-8 sm:py-7 lg:border-l-2">
                 <div className="flex shrink-0 items-baseline justify-between gap-4">
-                  <h4 className="font-[family-name:var(--font-hero-serif)] text-[1.85rem] font-medium leading-none tracking-[-0.03em] text-black">
+                  <h4 className="font-display text-[1.85rem] font-medium leading-none tracking-[-0.03em] text-black">
                     Reviews
                   </h4>
-                  <p className="font-[family-name:var(--font-geist-mono)] text-[0.58rem] uppercase tracking-[0.12em] text-neutral-400">
+                  <p className="font-label text-[0.58rem] uppercase tracking-[0.12em] text-neutral-400">
                     {reviews.length} written
                   </p>
                 </div>
@@ -772,14 +772,14 @@ export default function FragranceDetailPopup({
                         className="py-5 first:pt-0"
                       >
                         <div className="flex items-start justify-between gap-3">
-                          <p className="text-[0.95rem] font-medium text-black">
+                          <p className="font-body text-[0.95rem] font-bold text-black">
                             {item.name}
                           </p>
-                          <span className="shrink-0 border border-black bg-brand-cream px-2 py-1 font-[family-name:var(--font-geist-mono)] text-[0.65rem] text-black">
+                          <span className="font-label shrink-0 border border-black bg-brand-cream px-2 py-1 text-[0.65rem] font-bold text-black">
                             {item.rating.toFixed(1)}/10
                           </span>
                         </div>
-                        <p className="mt-2 max-w-[28ch] text-[0.88rem] leading-relaxed text-neutral-600">
+                        <p className="font-body mt-2 max-w-[28ch] text-[0.88rem] font-medium leading-relaxed text-neutral-600">
                           {item.review}
                         </p>
                       </div>

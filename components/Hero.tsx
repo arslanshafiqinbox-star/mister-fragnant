@@ -36,7 +36,7 @@ export default function Hero() {
   return (
     <section className="bg-brand-blue px-5 pb-10 pt-10 sm:px-8 sm:pt-14 lg:px-12 lg:pb-12 lg:pt-16">
       <div className="mx-auto w-full max-w-[1400px]">
-        <h1 className="font-[family-name:var(--font-hero-serif)] text-[clamp(2.6rem,7vw,6.4rem)] font-medium leading-[0.95] tracking-[-0.03em] text-brand-cream">
+        <h1 className="font-[family-name:var(--font-display)] text-[clamp(2.6rem,7vw,6.4rem)] font-black leading-[0.95] tracking-[-0.03em] text-brand-cream">
           Stay cool. Smell great.
         </h1>
 

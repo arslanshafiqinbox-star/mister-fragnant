@@ -283,7 +283,7 @@ export default function FragranceAlternatives() {
   return (
     <section id="alternatives" className="scroll-mt-[4.25rem] bg-brand-blue px-5 py-14 sm:px-8 sm:py-16 lg:px-12">
       <div className="mx-auto w-full max-w-[1400px]">
-        <h2 className="five-title relative z-10 mb-4 inline-block cursor-default border-[3px] border-black bg-brand-cream px-5 py-2.5 font-[family-name:var(--font-hero-serif)] text-[1.45rem] font-semibold leading-none tracking-[-0.02em] text-black shadow-[5px_5px_0_#000] sm:mb-5 sm:px-6 sm:text-[1.85rem]">
+        <h2 className="five-title relative z-10 mb-4 inline-block cursor-default border-[3px] border-black bg-brand-cream px-5 py-2.5 font-[family-name:var(--font-hero-serif)] text-[1.45rem] font-bold leading-none tracking-[-0.02em] text-black shadow-[5px_5px_0_#000] sm:mb-5 sm:px-6 sm:text-[1.85rem]">
           Alternatives
         </h2>
         <p className="mt-1 max-w-3xl text-[0.85rem] italic leading-relaxed text-brand-cream/80 sm:text-[0.9rem]">
@@ -369,10 +369,10 @@ export default function FragranceAlternatives() {
                   className="group flex w-full flex-col gap-3 border-b border-black/20 px-5 py-5 text-left last:border-b-0 transition-colors hover:bg-white sm:flex-row sm:items-center sm:justify-between sm:gap-6 sm:px-7 sm:py-6"
                 >
                   <div className="min-w-0">
-                    <h3 className="font-[family-name:var(--font-hero-serif)] text-[1.15rem] font-medium leading-[1.2] tracking-[-0.01em] text-black transition-transform duration-200 group-hover:translate-x-1 sm:text-[1.35rem]">
+                    <h3 className="font-[family-name:var(--font-hero-serif)] text-[1rem] font-bold leading-[1.2] tracking-[-0.01em] text-black transition-transform duration-200 group-hover:translate-x-1 sm:text-[1.35rem]">
                       {f1?.name || "—"} → {f2?.name || "—"}
                     </h3>
-                    <p className="mt-1.5 font-[family-name:var(--font-geist-mono)] text-[0.7rem] text-neutral-400">
+                    <p className="mt-1.5 font-[family-name:var(--font-geist-mono)] text-[0.6rem] text-neutral-400">
                       {f1?.brand || "—"} vs {f2?.brand || "—"}
                     </p>
                   </div>

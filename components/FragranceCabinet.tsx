@@ -215,7 +215,7 @@ export default function FragranceCabinet() {
   return (
     <section id="cabinet" className="scroll-mt-[4.25rem] bg-brand-blue px-5 py-14 sm:px-8 sm:py-16 lg:px-12">
       <div className="mx-auto w-full max-w-[1400px]">
-        <h2 className="five-title relative z-10 mb-4 inline-block cursor-default border-[3px] border-black bg-brand-cream px-5 py-2.5 font-[family-name:var(--font-hero-serif)] text-[1.45rem] font-semibold leading-none tracking-[-0.02em] text-black shadow-[5px_5px_0_#000] sm:mb-5 sm:px-6 sm:text-[1.85rem]">
+        <h2 className="five-title relative z-10 mb-4 inline-block cursor-default border-[3px] border-black bg-brand-cream px-5 py-2.5 font-[family-name:var(--font-hero-serif)] text-[1.45rem] font-bold leading-none tracking-[-0.02em] text-black shadow-[5px_5px_0_#000] sm:mb-5 sm:px-6 sm:text-[1.85rem]">
           Cabinet
         </h2>
 
@@ -412,15 +412,15 @@ export default function FragranceCabinet() {
                           }`}
                         >
                           <span className="min-w-0">
-                            <span className="block truncate font-[family-name:var(--font-hero-serif)] text-[1.05rem] font-medium leading-tight tracking-[-0.02em]">
+                            <span className="font-display block truncate text-[1.05rem] font-semibold leading-tight tracking-[-0.02em]">
                               {fragrance.name}
                             </span>
-                            <span className="mt-0.5 block truncate text-[0.72rem] text-neutral-400">
+                            <span className="font-body mt-0.5 block truncate text-[0.72rem] font-medium text-neutral-400">
                               {fragrance.brand}
                             </span>
                           </span>
                           <span
-                            className={`mb-0.5 mr-0.5 shrink-0 border-2 bg-brand-red px-2 py-1 font-[family-name:var(--font-geist-mono)] text-[0.72rem] leading-none text-black ${
+                            className={`font-label mb-0.5 mr-0.5 shrink-0 border-2 bg-brand-red px-2 py-1 text-[0.72rem] font-bold leading-none text-black ${
                               active
                                 ? "border-white shadow-[2px_2px_0_#fff]"
                                 : "border-black shadow-[2px_2px_0_#000]"

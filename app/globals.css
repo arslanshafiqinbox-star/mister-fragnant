@@ -21,9 +21,25 @@
 }
 
 body {
+  --font-display: var(--font-bricolage), var(--font-manrope), sans-serif;
+  --font-hero-serif: var(--font-display);
+  --font-body: var(--font-manrope), sans-serif;
+  --font-label: var(--font-space), ui-monospace, monospace;
   background: var(--brand-blue);
   color: #000000;
   font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
+}
+
+.font-display {
+  font-family: var(--font-bricolage), var(--font-manrope), sans-serif;
+}
+
+.font-body {
+  font-family: var(--font-manrope), sans-serif;
+}
+
+.font-label {
+  font-family: var(--font-space), ui-monospace, monospace;
 }
 
 @keyframes stamp-inset {
